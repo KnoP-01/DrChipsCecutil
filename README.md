@@ -1,14 +1,21 @@
-# Cecutil
-created 2019 Nov. 14.
+# cecutil
+_Save/restore window position, marks and user maps_
 
-DrChip's (Charles Campbell) Utilities for Vim  
+Unofficial repository of DrChip's (Charles Campbell) Utilities for Vim:  
 http://www.drchip.org/astronaut/vim/index.html#CECUTIL
 
-Created solely to be able to use vim-plug  
-https://github.com/junegunn/vim-plug
+Other Dr Chip plugins, e.g. Align and vis, depend on it.
+
+## Installation
+
+Use whatever Vim plugin manager you want. E.g., for
+[vim-plug](https://github.com/junegunn/vim-plug):
+
+```vim
+Plug 'dr-chip-vim-scripts/cecutil'
+```
 
 ## Version
-
 <pre>
 " cecutil.vim : save/restore window position
 "               save/restore mark position
@@ -21,7 +28,6 @@ https://github.com/junegunn/vim-plug
 
 
 ## Help header
-
 <pre>
 cecutil.txt     DrChip's Utilities                              Sep 29, 2009
 
